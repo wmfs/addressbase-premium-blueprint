@@ -41,10 +41,10 @@
     "@wmfs/tymly": "1.337.0",
     "@wmfs/tymly-test-helpers": "1.24.3",
     "@wmfs/gazetteer-blueprint": "1.43.0",
-    "@wmfs/tymly-etl-plugin": "1.195.0",
+    "@wmfs/tymly-etl-plugin": "1.196.0",
     "@wmfs/tymly-pg-plugin": "1.357.0",
     "@wmfs/tymly-conflict-resolution-plugin": "1.9.0",
-    "@wmfs/tymly-cardscript-plugin": "1.59.0"
+    "@wmfs/tymly-cardscript-plugin": "1.60.0"
   },
   "scripts": {
     "lint": "standard",
