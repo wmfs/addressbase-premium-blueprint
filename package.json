@@ -44,7 +44,7 @@
     "@wmfs/tymly-etl-plugin": "1.196.0",
     "@wmfs/tymly-pg-plugin": "1.357.0",
     "@wmfs/tymly-conflict-resolution-plugin": "1.9.0",
-    "@wmfs/tymly-cardscript-plugin": "1.60.0"
+    "@wmfs/tymly-cardscript-plugin": "1.61.0"
   },
   "scripts": {
     "lint": "standard",
